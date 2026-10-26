@@ -74,7 +74,7 @@ EPISODE_TAGS: dict[str, str] = {
     "React/FastAPI適応": r"React|Fast\s*API",
     "APIリクエスト60〜70%削減": r"60\s*[〜~～]\s*70\s*[%％]",
     "実装速度30〜40%向上": r"30\s*[〜~～]\s*40\s*[%％]",
-    "タスク約1か月短縮": r"[1１一]\s*(か|ヶ|カ|ケ|箇)?月(ほど|程|間)?短縮|一月短縮",
+    "タスク約1か月短縮(使用禁止)": r"[1１一]\s*(か|ヶ|カ|ケ|箇)?月(ほど|程|間)?短縮|一月短縮",
     "家族FB・mecap": r"家族|mecap|タイマーアプリ|タスク時間管理アプリ|作業時間を(測定|計測)",
     "NovelAssistEditor": r"NovelAssistEditor|小説",
     "勉強会・登壇": r"登壇|iOSDC|try!?\s*Swift|stmn|勉強会",

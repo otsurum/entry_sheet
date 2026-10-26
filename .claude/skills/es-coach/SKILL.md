@@ -63,7 +63,7 @@ python3 .claude/skills/es-coach/scripts/es_index.py --episodes --company MIXI   
 
 ### 3. 素材を選ぶ
 `question-types.md` の該当節で軸を決め、`self_introduce.md` の該当エピソード（課題／行動／成果／学び）を1本選ぶ。自己PR・ガクチカはエピソード1本に絞る。過去回答で複数本を詰めたものは例外なく字数超過している。
-数値は正典表からのみ。使い回し感を避けたいときは、企業別回答で未使用の「タスク約1か月短縮」や夏インターン3社（チームラボ・サイボウズ・kubell）を検討する。
+数値は正典表からのみ。使い回し感を避けたいときは、夏インターン3社（チームラボ・サイボウズ・kubell）を検討する。
 
 ### 4. 企業リサーチ（志望動機・挑戦したいこと・ビジョン・きっかけ・逆質問のみ）
 まず `.claude/skills/es-coach/history/companies/企業名.md` があるか見る。あれば読んで使い、Web 検索は足りない情報があるときだけにする（`company-research.md` の手順0）。無ければ `references/company-research.md` の手順で WebSearch 2〜4回、WebFetch 2〜3ページ。固有名詞ごとに「事実・出典 URL・結べる素材」と、**求める人物像・バリュー・職種要件**を `$W/research.md` にメモし、最終報告に載せる（`$W` は `review.md` の作業ディレクトリ）。自己PR・ガクチカ・研究では必須ではないが、同じ企業で既にリサーチ済みならメモを使い回して S2（求める人物像との一致）に活かす。

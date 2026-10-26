@@ -28,7 +28,7 @@
 python3 .claude/skills/es-coach/scripts/knowledge.py add --stage output --source review --round 1 \
   --category appeal --company MIXI --question "挑戦したいこと" \
   --problem "第2段落が「チームで協力して課題を解決」で終わり、誰でも書ける内容だった" \
-  --fix "PR分割を選んだ判断理由と、約1か月短縮の結果を書いた" \
+  --fix "PR分割を選んだ判断理由と、レビュー待ちが減った結果を書いた" \
   --lesson "エピソード段落は一般論で締めず、自分が選んだ方法とその理由で締める"
 ```
 
