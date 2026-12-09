@@ -2,6 +2,13 @@
 アカウント: 
 https://github.com/otsurum
 
+## Zenn
+アカウント:
+https://zenn.dev/otsurum
+
+iOSDC Japan 2026に参加しました（2026年9月19日公開）:
+https://zenn.dev/otsurum/articles/1de3e855b3a5f1
+
 ## 開発経験
 2025年5月より、スタートアップ企業にてiOSエンジニアとしてtoB向けアプリの開発に従事しています（週3〜4日、iOSチーム3〜4名）。TCA（The Composable Architecture）を用いた新機能実装や、iPad向けに設計されていたアプリのiPhone対応を担当しました。既存の設計思想を理解した上でView構造を再設計し、画面サイズに応じたUI最適化を行いました。
 

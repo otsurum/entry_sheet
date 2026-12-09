@@ -30,7 +30,7 @@
 |---|---|---|
 | 共通プロフィール（開発経験の段落、学歴、インターン4社の期間・役割、インターンでの貢献の内訳） | L1〜L100（企業見出しより前） | `sed -n '1,100p' entry_sheet.md` で読める |
 | 研究内容（対話ロボット） | GREE「学業やゼミ、研究室で取り組んだ内容」 | 素材はこの1段落だけ。担当範囲・評価指標・成果が無いので、研究設問ではユーザーにヒアリングする |
-| mecap（App Store URL）、NovelAssistEditor（GitHub URL）、GitHub アカウント | GREE「公開している…制作物」、MIXI「GitHub, Qiitaなど…」 | URL はここからコピーする |
+| mecap（App Store URL）、NovelAssistEditor（GitHub URL）、GitHub アカウント、Zenn アカウントと記事 URL | 冒頭の `## GitHub` `## Zenn`（L1〜L10）、GREE「公開している…制作物」、MIXI「GitHub, Qiitaなど…」 | URL はここからコピーする。Zenn の記事は iOSDC Japan 2026 参加体験記と iOSDC2024 体験記の2本 |
 | 勉強会の年次（iOSDC 2024/2026、try! Swift Tokyo 2024〜2026、Nagoya.swift、mobile stmn） | MIXI「技術系イベント、インターンシップ…」 | |
 | 自認する弱み3つ（テストコード習慣 / 大規模データ・スケーラビリティ / 要件定義段階の設計力）とその取り組み | DeNA「ソフトウェアエンジニアとしての課題」「〜課題に対する取り組み」 | 弱み系・成長計画系・挑戦したいこと系の素材 |
 | Swift Testing × TCA への関心（NovelAssistEditor の Reducer に単体テスト追加中） | MIXI「現在興味を持っている技術」 | 注目技術系 |
