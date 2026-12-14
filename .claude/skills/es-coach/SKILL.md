@@ -1,7 +1,7 @@
 ---
 name: es-coach
 description: >-
-  新卒本選考の履歴書・ES（エントリーシート）の設問に対し、self_introduce.md と entry_sheet.md の素材から
+  新卒本選考の履歴書・ES（エントリーシート）の設問に対し、self_introduce.md・self_analysis.md・entry_sheet.md の素材から
   回答の下書きを作成し、既存回答を採点基準で添削・修正する。志望動機、自己PR、ガクチカ、学生時代に力を入れたこと、
   研究内容、キャリアビジョン、入社後に挑戦したいこと、注目している技術・サービス、キャッチコピー、逆質問、弱み、
   文字数調整（○字以内に収める・削る・増やす）、ES添削、履歴書、エントリーシート、「企業名＋設問＋文字数」だけの
@@ -24,7 +24,8 @@ description: >-
 
 - 書き手は名古屋工業大学大学院 情報工学専攻の修士1年（2028年3月修了見込）。iOS ネイティブが主軸（約3年）、副次で React/FastAPI。研究は対話ロボット。
 - **過去 ES はほぼインターン向け**で、長期インターン先（燈）は 2026年6月に終了している。そのまま流用すると「インターンでは〜したい」「現在従事しています」が残り、事実と時制がずれる。流用時は `references/style-guide.md` の変換表で必ず直す。
-- 素材の正典は `self_introduce.md`（強み・エピソード）と `entry_sheet.md`（過去回答・研究・URL・経歴）。`README.md` は旧版なので読まない。
+- 素材の正典は `self_introduce.md`（強み・エピソード）、`self_analysis.md`（価値観・動機・恐れ・就活の軸）、`entry_sheet.md`（過去回答・研究・URL・経歴）の3つ。`README.md` は旧版なので読まない。
+- 「何をやったか」は `self_introduce.md` / `entry_sheet.md`、「なぜやるのか」は `self_analysis.md`。企業ごとに変わる設問（志望動機・挑戦したいこと・キャリアビジョン・逆質問）は、企業の固有名詞と `self_analysis.md`「就活の軸」を結ぶと、他社に使い回せない回答になる。
 - ES は面接で深掘りされる。本人が説明できない数値や出来事を1つ書くと、その1つで信用を失う。使える数値は `references/material-index.md` の正典表にあるものだけ。
 
 ## 最初に読むもの
@@ -35,6 +36,8 @@ description: >-
 
 `entry_sheet.md` は 78KB あるので全文 Read しない。`es_index.py` も引数なしの全体一覧は出さず、手順2の `--company` `--question` `--episodes --company` で必要な箇所だけ取り出す（全体一覧が要るのは、どの企業に何を書いたか分からないときだけ）。
 参照ファイルは必要な節だけ読む。何度も読み直さない。
+
+動機・価値観の裏づけが要る設問（志望動機・就活の軸・キャリアビジョン・挑戦したいこと・キャッチコピー・弱み・失敗から学んだこと・原体験）では、`self_analysis.md` 末尾の「ES・面接での使いどころ」表で引く見出しを決め、**その見出しだけ**読む（168行なので全文 Read してもよいが、表から入ると早い）。
 
 設問タイプが決まったら `references/question-types.md` の該当節。執筆後と添削時は `references/rubric.md`。骨子と完成稿のレビュー時は `references/review.md`。志望動機・挑戦したいこと・ビジョン・逆質問は `references/company-research.md`。文体で迷ったら `references/style-guide.md`。
 
@@ -62,7 +65,8 @@ python3 .claude/skills/es-coach/scripts/es_index.py --episodes --company MIXI   
 他社向けの良い回答は土台にできる。同じ企業では同じエピソードを2設問で使わない（読み手は全設問を続けて読む）。
 
 ### 3. 素材を選ぶ
-`question-types.md` の該当節で軸を決め、`self_introduce.md` の該当エピソード（課題／行動／成果／学び）を1本選ぶ。自己PR・ガクチカはエピソード1本に絞る。過去回答で複数本を詰めたものは例外なく字数超過している。
+`question-types.md` の該当節で軸を決め、`self_introduce.md` の該当エピソード（課題／行動／成果／学び）を1本選ぶ。自己PR・ガクチカはエピソード1本に絞る。
+**エピソードを選んだら、その動機を `self_analysis.md` から1つ組にする**（例: 「3日で不具合修正」←「試行錯誤そのものが好き」、「mecap を家族の指摘で作り直した」←「自分が作ったものが動くのが嬉しい」＋課題発見力という自分への宿題）。事実だけを並べた回答は S3（差別化）で弱くなる。志望動機・ビジョン系では、エピソードより先に `self_analysis.md`「就活の軸」「将来へのヴィジョン」から筋を決める。過去回答で複数本を詰めたものは例外なく字数超過している。
 数値は正典表からのみ。使い回し感を避けたいときは、夏インターン3社（チームラボ・サイボウズ・kubell）を検討する。
 
 ### 4. 企業リサーチ（志望動機・挑戦したいこと・ビジョン・きっかけ・逆質問のみ）
@@ -75,6 +79,7 @@ python3 .claude/skills/es-coach/scripts/es_index.py --episodes --company MIXI   
 - 評価してほしい一点（採用担当に残したい印象。例:「チームの開発速度を仕組みで上げられる人」）
 - 対応させる求める人物像・バリュー・職種要件（根拠はリサーチメモ）
 - 使うエピソード・数値と、差別化ポイント（この人にしか書けない判断・工夫）
+- 動機・価値観の裏づけ（`self_analysis.md` の引いた見出し名。不要な設問タイプなら「なし」と書く）
 - 段落ごとの役割と目安字数
 
 **自動レビュー（段階 P）**: `references/review.md` に従い、plan.md を自分でチェックリスト判定 → FAIL なら直して再判定。合格するまで、**最大5回**。記録は `$W/reviews/plan_r{N}.md`。「要修正」を直したら1件ずつ `knowledge.py add --stage plan --source review --round N ...` で記録する。5回で合格しなければ、残りの指摘を添えて骨子をユーザーに示し、判断を仰ぐ。
@@ -112,6 +117,7 @@ python3 .claude/skills/es-coach/scripts/append_entry.py --company MIXI --questio
 選考通過の観点: S1〜S6 すべて ○（評価してほしい一点: 〜）
 自動レビュー: 段階 P 第1回 PASS / 段階 O 第2回 PASS（直さなかった提案: 〜）
 使用エピソード: …（この企業の他設問と重複なし）
+引いた動機: self_analysis.md「見出し」（不要な設問タイプなら「なし」）
 企業固有名詞と出典: 〜（URL）／〜（URL）
 確認事項: 推測した点、追加できる数値の有無、表記の選択
 追記先: entry_sheet.md 「## 企業名」セクション末尾（L xxx）
@@ -154,6 +160,7 @@ python3 .claude/skills/es-coach/scripts/append_entry.py --company MIXI --questio
 | ファイル | いつ読むか |
 |---|---|
 | `references/material-index.md` | 毎回最初。素材の所在、正典数値、時系列、表記慣習 |
+| `self_analysis.md`（プロジェクトルート） | 動機・価値観・就活の軸。末尾の「ES・面接での使いどころ」表 → 該当見出し |
 | `references/question-types.md` | 設問タイプが決まったら該当節 |
 | `references/rubric.md` | 執筆後のセルフチェック、添削時（8項目＋選考通過の観点） |
 | `references/review.md` | 骨子（段階 P）と完成稿（段階 O）の自動レビュー。各段階最大5回 |
