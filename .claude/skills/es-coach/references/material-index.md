@@ -11,6 +11,8 @@
 | `self_analysis.md` | 内面の自己分析（価値観・動機・恐れ・就活の軸）の正典（168行） | 全文 Read してよい。事実や数値は持たないので、エピソードは `self_introduce.md` と併用する |
 | `entry_sheet.md` | 12社分の過去 ES（806行・78KB） | 全文 Read しない。`scripts/es_index.py` で索引 → 必要な企業・設問だけ読む |
 | `README.md` | `self_introduce.md` の旧版（重複） | 参照しない。整理（削除や archive 移動）はユーザーの判断 |
+| `interview/questions.md` | 面接の想定質問集（Q1〜Q27＋短問）。質問ごとに回答の骨子と引く素材 | 面接対策用。ES では参照しないが、設問と骨子が対応するので表現の重複チェックには使える |
+| `companies/企業名.md` | 面接用の企業情報（事業・バリュー・技術・接点・説明会で聞いた話） | 企業リサーチ時、`history/companies/` と合わせて先に読む。事実を二重管理しない |
 | `live_coding.md` | ライブコーディング対策メモ | ES には無関係 |
 
 ## self_introduce.md の地図
