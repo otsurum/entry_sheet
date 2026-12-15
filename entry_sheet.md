@@ -1,9 +1,11 @@
-## GitHub 
-アカウント: 
+## 公開アカウント
+GitHub:
 https://github.com/otsurum
 
-## Zenn
-アカウント:
+Wantedly:
+https://www.wantedly.com/id/aki_ima_b
+
+Zenn:
 https://zenn.dev/otsurum
 
 iOSDC Japan 2026に参加しました（2026年9月19日公開）:
@@ -138,9 +140,12 @@ iOSエンジニア
 インターン期間中はスクラムで開発し、何をするのかや実施したこと、次にすると良いことを話し合ってチーム内の意識をまとめました。
 
 
-## GitHub 
-アカウント: 
+## 公開アカウント
+GitHub:
 https://github.com/otsurum
+
+Wantedly:
+https://www.wantedly.com/id/aki_ima_b
 
 ## 志望動機
 
@@ -811,6 +816,9 @@ https://apps.apple.com/jp/app/mecap/id6743491726
 小説設定管理&執筆アプリ:
 https://github.com/otsurum/NovelAssistEditor
 
+Wantedlyプロフィール:
+https://www.wantedly.com/id/aki_ima_b
+
 ## 技術系イベント、インターンシップ、アルバイト等の参加経験がございましたら、イベント名/参加企業を教えてください。 ※インターンシップやアルバイトの場合、時期や期間、目的、利用言語など添えてください 記載例：MIXI(2023年10月〜2024年2月、サーバサイド開発、Ruby）（800文字以内）*
 燈株式会社/学生インターン
 iOSエンジニア
@@ -946,6 +954,8 @@ mecap（作業時間を測定・記録するiOSアプリ、App Storeで公開中
 
 GitHubアカウント：https://github.com/otsurum
 
+Wantedlyプロフィール：https://www.wantedly.com/id/aki_ima_b
+
 ### Q7.ご自身で技術的な情報発信をしているURLやアカウントがあれば教えてください。 （GitHub、Qiita、ブログ、Xアカウントなど、複数記述可）
 GitHubアカウント:
 https://github.com/otsurum
@@ -955,6 +965,9 @@ https://github.com/otsurum/NovelAssistEditor
 
 タスク時間管理アプリ mecap（App Storeで公開中）:
 https://apps.apple.com/jp/app/mecap/id6743491726
+
+Wantedlyプロフィール:
+https://www.wantedly.com/id/aki_ima_b
 
 ### Q8.長期間（目安としては1ヶ月以上）にわたってグループで何かに取り組み、やり切ったエピソードを200文字程度で教えてください。（技術的なエピソード以外でも可）
 工事現場向けWebアプリのチーム開発を、2026年3月から5月までWeb未経験からやり切りました。当初は実装したものに対して不正な入力で意図しない動作をすると指摘を受け、何を確認すべきかも分かりませんでした。マネージャーのレビューを受けながら確認の観点を身につけ、入力値や動作の確認を続けました。後から配属されたインターン生には、実装や仕様の質問にマネージャーの代わりに答え、PRの説明や動作確認の改善点も共有しました。
